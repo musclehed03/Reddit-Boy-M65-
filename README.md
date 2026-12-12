@@ -1,3 +1,7 @@
+[![Title card](title-card.png)](https://github.com/musclehed03)
+
+[github.com/musclehed03](https://github.com/musclehed03) · [dollhousedeviants.com](https://dollhousedeviants.com)
+
 # Reddit Boy M65
 
 Game three of the Reddit Boy series — the "N64" one. (The wink is the point: M65 = N64.)
